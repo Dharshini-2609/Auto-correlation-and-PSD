@@ -1,6 +1,6 @@
 # Auto-correlation-and-PSD
 
-## EXPT.NO.6	SIMULATION OF AUTOCORRELATION AND PSD USING SCILAB 
+## EXPT.NO.7	SIMULATION OF AUTOCORRELATION AND PSD USING SCILAB 
 
 ### AIM:
  Write a program for Autocorrelation and PSD of signals in SCILAB and verify Wiener-Khinchin relation.
